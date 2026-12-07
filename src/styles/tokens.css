@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ui-color-primary: #4f46e5;
+  --ui-color-primary-hover: #4338ca;
+  --ui-color-surface: #ffffff;
+  --ui-color-border: #cbd5e1;
+  --ui-color-danger: #dc2626;
+  --ui-radius-md: 0.5rem;
+}
